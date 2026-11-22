@@ -1,0 +1,3 @@
+sku,medicine_name,generic_name,category,storage_condition,is_otc,branch_code,batch_number,quantity,unit_cost,manufacture_date,expiry_date
+MED-ABX-201,Augmentin Duo 625mg,Amoxicillin + Clavulanate,Antibiotics,Ambient (15-25°C),false,HSP-02,MC-CSV-101,120,8.40,2026-01-10,2027-01-25
+MED-OTC-601,ParaRelief Rapid 500mg,Paracetamol,Analgesics & OTC,Ambient (15-25°C),true,CLN-03,MC-CSV-102,250,4.20,2026-02-01,2027-03-15
