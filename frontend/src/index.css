@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.glass-card-dark {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.03) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-radial {
+  background:
+    radial-gradient(ellipse 65% 55% at 15% 45%, rgba(37, 99, 235, 0.25), transparent 70%),
+    radial-gradient(ellipse 55% 50% at 85% 35%, rgba(14, 165, 233, 0.22), transparent 70%),
+    linear-gradient(180deg, #050f1e 0%, #091d3a 55%, #061325 100%);
+}
